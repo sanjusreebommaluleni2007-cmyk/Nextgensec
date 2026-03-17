@@ -1,0 +1,2 @@
+# Nextgensec
+Ai idea validator
