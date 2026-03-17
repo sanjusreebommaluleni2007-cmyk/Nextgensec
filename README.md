@@ -1,3 +1,3 @@
 # Nextgensec
 Ai idea validator
-check my portfolio here:https://churn-wheel-04678825.figma.site/
+check my prototype here:https://churn-wheel-04678825.figma.site/
